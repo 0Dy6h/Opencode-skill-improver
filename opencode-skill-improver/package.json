@@ -1,0 +1,46 @@
+{
+  "name": "opencode-skill-improver",
+  "version": "2.0.0",
+  "description": "A systematic workflow for evaluating, proposing, and safely implementing improvements to existing OpenCode skills",
+  "main": "SKILL.md",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "echo \"Linting SKILL.md...\"",
+    "validate": "node scripts/validate.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/opencode-skill-improver.git"
+  },
+  "keywords": [
+    "opencode",
+    "skill",
+    "improvement",
+    "quality",
+    "workflow",
+    "ai",
+    "coding"
+  ],
+  "author": "OpenCode Community",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/opencode-skill-improver/issues"
+  },
+  "homepage": "https://github.com/yourusername/opencode-skill-improver#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "SKILL.md",
+    "examples/",
+    "references/",
+    "scripts/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "directories": {
+    "example": "examples",
+    "lib": "references"
+  }
+}
